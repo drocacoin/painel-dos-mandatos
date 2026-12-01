@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-26T19:23:25-03:00",
+  "atualizadoEm": "2026-12-01T00:55:02-03:00",
   "itens": [
     {
       "identificacao": "PL 1/2023",
@@ -856,6 +856,14 @@
       "ementa": "Altera o Ato das Disposições Constitucionais Transitórias para disciplinar a transição para a cobrança do Imposto Seletivo.",
       "codSituacao": 1285,
       "situacao": "Tramitação Finalizada"
+    },
+    {
+      "identificacao": "PL 6017/2026",
+      "id": 2660568,
+      "data": "2026-11-27",
+      "ementa": "Reestrutura a Carreira de Finanças e Controle e dá outras providências.",
+      "codSituacao": null,
+      "situacao": null
     }
   ]
 }

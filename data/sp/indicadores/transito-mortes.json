@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-10-20T15:01:25-03:00",
+  "atualizadoEm": "2026-12-01T00:53:36-03:00",
   "serie": [
     {
       "periodo": "2023-01",
@@ -55,51 +55,51 @@
     },
     {
       "periodo": "2024-02",
-      "valor": 5576
+      "valor": 5575
     },
     {
       "periodo": "2024-03",
-      "valor": 5661
+      "valor": 5660
     },
     {
       "periodo": "2024-04",
-      "valor": 5788
+      "valor": 5787
     },
     {
       "periodo": "2024-05",
-      "valor": 5946
+      "valor": 5945
     },
     {
       "periodo": "2024-06",
-      "valor": 6069
+      "valor": 6068
     },
     {
       "periodo": "2024-07",
-      "valor": 6175
+      "valor": 6174
     },
     {
       "periodo": "2024-08",
-      "valor": 6265
+      "valor": 6264
     },
     {
       "periodo": "2024-09",
-      "valor": 6241
+      "valor": 6240
     },
     {
       "periodo": "2024-10",
-      "valor": 6228
-    },
-    {
-      "periodo": "2024-11",
       "valor": 6227
     },
     {
+      "periodo": "2024-11",
+      "valor": 6226
+    },
+    {
       "periodo": "2024-12",
-      "valor": 6171
+      "valor": 6170
     },
     {
       "periodo": "2025-01",
-      "valor": 6224
+      "valor": 6223
     },
     {
       "periodo": "2025-02",
@@ -163,23 +163,27 @@
     },
     {
       "periodo": "2026-05",
-      "valor": 6001
+      "valor": 6002
     },
     {
       "periodo": "2026-06",
-      "valor": 5944
+      "valor": 5945
     },
     {
       "periodo": "2026-07",
-      "valor": 5924
+      "valor": 5926
     },
     {
       "periodo": "2026-08",
-      "valor": 5921
+      "valor": 5923
     },
     {
       "periodo": "2026-09",
-      "valor": 5916,
+      "valor": 5950
+    },
+    {
+      "periodo": "2026-10",
+      "valor": 5973,
       "nota": "preliminar"
     }
   ]
