@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-10-05T17:42:28-03:00",
+  "atualizadoEm": "2026-12-02T08:50:27-03:00",
   "anos": [
     {
       "ano": 2023,
@@ -316,104 +316,104 @@
     },
     {
       "ano": 2026,
-      "bimestre": 4,
-      "total": 238281363077,
+      "bimestre": 5,
+      "total": 299270634259.73,
       "funcoes": [
         {
           "funcao": "Legislativa",
-          "liquidado": 2279950491.3
+          "liquidado": 2843723532.83
         },
         {
           "funcao": "Judiciária",
-          "liquidado": 15255217316.67
+          "liquidado": 18987547769.73
         },
         {
           "funcao": "Essencial à Justiça",
-          "liquidado": 6412675014.76
+          "liquidado": 8039731778.11
         },
         {
           "funcao": "Administração",
-          "liquidado": 6203060211.09
+          "liquidado": 7621601462.71
         },
         {
           "funcao": "Segurança Pública",
-          "liquidado": 11704695394.84
+          "liquidado": 14716746093.83
         },
         {
           "funcao": "Assistência Social",
-          "liquidado": 1069271576.92
+          "liquidado": 1323544767.4
         },
         {
           "funcao": "Previdência Social",
-          "liquidado": 21209163839.92
+          "liquidado": 26611779438.44
         },
         {
           "funcao": "Saúde",
-          "liquidado": 27239541489.32
+          "liquidado": 34633365921.43
         },
         {
           "funcao": "Trabalho",
-          "liquidado": 14922822.64
+          "liquidado": 18444095.16
         },
         {
           "funcao": "Educação",
-          "liquidado": 45603282303.72
+          "liquidado": 58201658402.16
         },
         {
           "funcao": "Cultura",
-          "liquidado": 766491182.16
+          "liquidado": 990202821.43
         },
         {
           "funcao": "Direitos da Cidadania",
-          "liquidado": 4645392668.24
+          "liquidado": 5791072746.13
         },
         {
           "funcao": "Habitação",
-          "liquidado": 1327163405.12
+          "liquidado": 1603922515.76
         },
         {
           "funcao": "Saneamento",
-          "liquidado": 260260039.35
+          "liquidado": 357484915.18
         },
         {
           "funcao": "Gestão Ambiental",
-          "liquidado": 1802207559.58
+          "liquidado": 2242043766.41
         },
         {
           "funcao": "Ciência e Tecnologia",
-          "liquidado": 1482584313.18
+          "liquidado": 1868148446.46
         },
         {
           "funcao": "Agricultura",
-          "liquidado": 591641151.69
+          "liquidado": 719136872.22
         },
         {
           "funcao": "Organização Agrária",
-          "liquidado": 71093858.38
+          "liquidado": 87521443.32
         },
         {
           "funcao": "Comércio e Serviços",
-          "liquidado": 183165728.66
+          "liquidado": 216816076.28
         },
         {
           "funcao": "Comunicações",
-          "liquidado": 50644176.2
+          "liquidado": 84838879.27
         },
         {
           "funcao": "Energia",
-          "liquidado": 5177121.23
+          "liquidado": 10001644.54
         },
         {
           "funcao": "Transporte",
-          "liquidado": 12861364925.16
+          "liquidado": 16198837025.8
         },
         {
           "funcao": "Desporto e Lazer",
-          "liquidado": 146765102.47
+          "liquidado": 193800363.58
         },
         {
           "funcao": "Encargos Especiais",
-          "liquidado": 77095631384.4
+          "liquidado": 95908663481.55
         }
       ]
     }

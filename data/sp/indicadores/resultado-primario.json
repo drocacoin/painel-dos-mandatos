@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-10-05T07:55:20-03:00",
+  "atualizadoEm": "2026-12-02T08:48:17-03:00",
   "serie": [
     {
       "periodo": "2023",
@@ -15,8 +15,8 @@
     },
     {
       "periodo": "2026",
-      "valor": 5341116534.66,
-      "nota": "jan-ago"
+      "valor": 7271679500.45,
+      "nota": "jan-out"
     }
   ]
 }
