@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T08:50:33-03:00",
+  "atualizadoEm": "2026-12-03T12:54:37-03:00",
   "itens": [
     {
       "identificacao": "MPV 1154/2023",
@@ -1986,7 +1986,7 @@
       "codigoMateria": 174944,
       "data": "2026-07-03",
       "ementa": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
-      "situacao": "REMETIDA À SANÇÃO",
+      "situacao": "TRANSFORMADA EM NORMA JURÍDICA COM VETO PARCIAL",
       "deliberacao": "APROVADO_PLV",
       "tramitando": false
     },
@@ -2050,7 +2050,7 @@
       "data": "2026-07-31",
       "ementa": "Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 3.473.000.000,00, para os fins que especifica.",
       "situacao": "SEM EFICÁCIA",
-      "deliberacao": null,
+      "deliberacao": "PERDA_EFICACIA",
       "tramitando": false
     },
     {
@@ -2059,7 +2059,7 @@
       "data": "2026-08-01",
       "ementa": "Altera a Lei nº 14.042, de 19 de agosto de 2020, para autorizar a União a aumentar a sua participação no Fundo Garantidor para Investimentos - FGI; altera a Lei nº 13.999, de 18 de maio de 2020, para autorizar a União a aumentar a sua participação no Fundo Garantidor de Operações - FGO; altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para autorizar a combinação de recursos das instituições financeiras habilitadas com os destinados pela União, para viabilizar as operações de crédito no âmbito do Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes; altera a Medida Provisória nº 1.355, de 4 de maio de 2026, para ampliar o prazo de execução das ações de educação financeira adotadas pelas instituições financeiras participantes do Programa Extraordinário de Reequilíbrio Financeiro das Famílias - Novo Desenrola Brasil; e altera a Lei nº 11.977, de 7 de julho de 2009, e a Lei nº 14.620, de 13 de julho de 2023, para dispor sobre o Programa Minha Casa, Minha Vida.",
       "situacao": "SEM EFICÁCIA",
-      "deliberacao": null,
+      "deliberacao": "PERDA_EFICACIA",
       "tramitando": false
     },
     {
@@ -2067,18 +2067,18 @@
       "codigoMateria": 175449,
       "data": "2026-08-13",
       "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica.",
-      "situacao": "AGUARDANDO LEITURA",
-      "deliberacao": null,
-      "tramitando": true
+      "situacao": "APROVADA",
+      "deliberacao": "APROVADO_NA_INTEGRA",
+      "tramitando": false
     },
     {
       "identificacao": "MPV 1384/2026",
       "codigoMateria": 175455,
       "data": "2026-08-13",
       "ementa": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de R$ 924.985.960,00, para os fins que especifica.",
-      "situacao": "AGUARDANDO LEITURA",
-      "deliberacao": null,
-      "tramitando": true
+      "situacao": "APROVADA",
+      "deliberacao": "APROVADO_NA_INTEGRA",
+      "tramitando": false
     },
     {
       "identificacao": "MPV 1385/2026",
@@ -2193,9 +2193,9 @@
       "codigoMateria": 176004,
       "data": "2026-10-21",
       "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00, para o fim que especifica.",
-      "situacao": "AGUARDANDO LEITURA",
-      "deliberacao": null,
-      "tramitando": true
+      "situacao": "APROVADA",
+      "deliberacao": "APROVADO_NA_INTEGRA",
+      "tramitando": false
     },
     {
       "identificacao": "MPV 1398/2026",
@@ -2211,7 +2211,7 @@
       "codigoMateria": 176208,
       "data": "2026-11-04",
       "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "situacao": "AGUARDANDO INSTALAÇÃO DA COMISSÃO",
+      "situacao": "MATÉRIA COM A RELATORIA",
       "deliberacao": null,
       "tramitando": true
     },
@@ -2229,7 +2229,7 @@
       "codigoMateria": 176648,
       "data": "2026-11-30",
       "ementa": "Altera a Lei nº 8.745, de 9 de dezembro de 1993, para permitir a prorrogação de contratos por tempo determinado destinados ao combate a emergências ambientais.",
-      "situacao": "AGUARDANDO DESIGNAÇÃO MEMBROS COMISSÃO",
+      "situacao": "MATÉRIA DESPACHADA",
       "deliberacao": null,
       "tramitando": true
     },
@@ -2238,7 +2238,7 @@
       "codigoMateria": 176649,
       "data": "2026-11-30",
       "ementa": "Abre crédito extraordinário, em favor dos Ministérios do Meio Ambiente e Mudança do Clima, do Desenvolvimento e Assistência Social, Família e Combate à Fome e dos Povos Indígenas, no valor de R$ 24.628.340,00, para os fins que especifica.",
-      "situacao": "AGUARDANDO DESPACHO",
+      "situacao": "MATÉRIA DESPACHADA",
       "deliberacao": null,
       "tramitando": true
     },
@@ -2247,7 +2247,7 @@
       "codigoMateria": 176650,
       "data": "2026-11-30",
       "ementa": "Abre crédito extraordinário em favor do Ministério de Minas e Energia, no valor de R$ 11.012.000.000,00, para os fins que especifica",
-      "situacao": "AGUARDANDO DESPACHO",
+      "situacao": "MATÉRIA DESPACHADA",
       "deliberacao": null,
       "tramitando": true
     }
