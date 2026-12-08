@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T18:32:33-03:00",
+  "atualizadoEm": "2026-12-08T00:01:26-03:00",
   "itens": [
     {
       "identificacao": "PL 1/2023",
@@ -862,16 +862,16 @@
       "id": 2660568,
       "data": "2026-11-27",
       "ementa": "Reestrutura a Carreira de Finanças e Controle e dá outras providências.",
-      "codSituacao": null,
-      "situacao": null
+      "codSituacao": 905,
+      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados"
     },
     {
       "identificacao": "PL 6120/2026",
       "id": 2662268,
       "data": "2026-12-04",
       "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
-      "codSituacao": null,
-      "situacao": null
+      "codSituacao": 905,
+      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados"
     }
   ]
 }
