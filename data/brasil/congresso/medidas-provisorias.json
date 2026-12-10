@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T21:07:59-03:00",
+  "atualizadoEm": "2026-12-10T01:11:26-03:00",
   "itens": [
     {
       "identificacao": "MPV 1154/2023",
@@ -2202,9 +2202,9 @@
       "codigoMateria": 176006,
       "data": "2026-10-21",
       "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica.",
-      "situacao": "AGUARDANDO LEITURA",
-      "deliberacao": null,
-      "tramitando": true
+      "situacao": "APROVADA",
+      "deliberacao": "APROVADO_NA_INTEGRA",
+      "tramitando": false
     },
     {
       "identificacao": "MPV 1399/2026",

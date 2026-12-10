@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T21:08:04-03:00",
+  "atualizadoEm": "2026-12-10T01:11:30-03:00",
   "itens": [
     {
       "identificacao": "PL 1/2023",
@@ -654,8 +654,8 @@
       "id": 2562481,
       "data": "2025-09-18",
       "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
-      "codSituacao": 910,
-      "situacao": "Aguardando Encaminhamento"
+      "codSituacao": 926,
+      "situacao": "Aguardando Apreciação pelo Senado Federal"
     },
     {
       "identificacao": "PL 4957/2025",
@@ -846,8 +846,8 @@
       "id": 2650051,
       "data": "2026-11-03",
       "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
-      "codSituacao": null,
-      "situacao": null
+      "codSituacao": 1293,
+      "situacao": "Aguardando Envio ao Senado Federal"
     },
     {
       "identificacao": "PEC 22/2026",
@@ -862,16 +862,16 @@
       "id": 2660568,
       "data": "2026-11-27",
       "ementa": "Reestrutura a Carreira de Finanças e Controle e dá outras providências.",
-      "codSituacao": 1210,
-      "situacao": "Aguardando Chancela e Publicação do Despacho"
+      "codSituacao": 1201,
+      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)"
     },
     {
       "identificacao": "PL 6120/2026",
       "id": 2662268,
       "data": "2026-12-04",
       "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
-      "codSituacao": 905,
-      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados"
+      "codSituacao": 1210,
+      "situacao": "Aguardando Chancela e Publicação do Despacho"
     }
   ]
 }
