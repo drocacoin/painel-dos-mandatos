@@ -1,6 +1,30 @@
 {
-  "atualizadoEm": "2026-12-10T01:11:30-03:00",
+  "atualizadoEm": "2026-12-12T03:35:33-03:00",
   "itens": [
+    {
+      "identificacao": "PL 3456/2026",
+      "id": 2087475,
+      "data": "2016-06-09",
+      "ementa": "Dispõe sobre o exercício da advocacia fora das atribuições institucionais para os titulares das carreiras jurídicas da Advocacia-Geral da União.",
+      "codSituacao": 926,
+      "situacao": "Aguardando Apreciação pelo Senado Federal"
+    },
+    {
+      "identificacao": "PLP 210/2026",
+      "id": 2122125,
+      "data": "2017-01-03",
+      "ementa": "Altera a Lei Complementar nº 73, de 10 de fevereiro de 1993, que institui a Lei Orgânica da Advocacia-Geral da União.",
+      "codSituacao": 926,
+      "situacao": "Aguardando Apreciação pelo Senado Federal"
+    },
+    {
+      "identificacao": "PL 3995/2024",
+      "id": 2163153,
+      "data": "2017-11-23",
+      "ementa": "Dispõe sobre a política de governança da administração pública federal direta, autárquica e fundacional.",
+      "codSituacao": 926,
+      "situacao": "Aguardando Apreciação pelo Senado Federal"
+    },
     {
       "identificacao": "PL 1/2023",
       "id": 2345485,
@@ -846,8 +870,8 @@
       "id": 2650051,
       "data": "2026-11-03",
       "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
-      "codSituacao": 1293,
-      "situacao": "Aguardando Envio ao Senado Federal"
+      "codSituacao": 924,
+      "situacao": "Pronta para Pauta"
     },
     {
       "identificacao": "PEC 22/2026",
