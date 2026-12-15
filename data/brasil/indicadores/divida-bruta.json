@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T00:51:23-03:00",
+  "atualizadoEm": "2026-12-15T07:48:40-03:00",
   "serie": [
     {
       "periodo": "2023-01",
@@ -79,7 +79,7 @@
     },
     {
       "periodo": "2024-08",
-      "valor": 77.36
+      "valor": 77.35
     },
     {
       "periodo": "2024-09",
@@ -87,11 +87,11 @@
     },
     {
       "periodo": "2024-10",
-      "valor": 77.38
+      "valor": 77.39
     },
     {
       "periodo": "2024-11",
-      "valor": 77.5
+      "valor": 77.51
     },
     {
       "periodo": "2024-12",
@@ -99,91 +99,91 @@
     },
     {
       "periodo": "2025-01",
-      "valor": 75.48
+      "valor": 75.43
     },
     {
       "periodo": "2025-02",
-      "valor": 75.78
+      "valor": 75.68
     },
     {
       "periodo": "2025-03",
-      "valor": 75.55
+      "valor": 75.4
     },
     {
       "periodo": "2025-04",
-      "valor": 75.62
+      "valor": 75.46
     },
     {
       "periodo": "2025-05",
-      "valor": 75.75
+      "valor": 75.57
     },
     {
       "periodo": "2025-06",
-      "valor": 76.3
+      "valor": 76.11
     },
     {
       "periodo": "2025-07",
-      "valor": 77.17
+      "valor": 76.94
     },
     {
       "periodo": "2025-08",
-      "valor": 77.31
+      "valor": 77.03
     },
     {
       "periodo": "2025-09",
-      "valor": 77.84
+      "valor": 77.49
     },
     {
       "periodo": "2025-10",
-      "valor": 78.29
+      "valor": 77.89
     },
     {
       "periodo": "2025-11",
-      "valor": 78.95
+      "valor": 78.5
     },
     {
       "periodo": "2025-12",
-      "valor": 78.64
+      "valor": 78.16
     },
     {
       "periodo": "2026-01",
-      "valor": 78.69
+      "valor": 78.2
     },
     {
       "periodo": "2026-02",
-      "valor": 79.12
+      "valor": 78.62
     },
     {
       "periodo": "2026-03",
-      "valor": 79.88
+      "valor": 79.36
     },
     {
       "periodo": "2026-04",
-      "valor": 80.1
+      "valor": 79.56
     },
     {
       "periodo": "2026-05",
-      "valor": 81.04
+      "valor": 80.49
     },
     {
       "periodo": "2026-06",
-      "valor": 81.95
+      "valor": 81.38
     },
     {
       "periodo": "2026-07",
-      "valor": 82.55
+      "valor": 81.97
     },
     {
       "periodo": "2026-08",
-      "valor": 82.93
+      "valor": 82.39
     },
     {
       "periodo": "2026-09",
-      "valor": 82.95
+      "valor": 82.46
     },
     {
       "periodo": "2026-10",
-      "valor": 83.7
+      "valor": 83.28
     }
   ]
 }
