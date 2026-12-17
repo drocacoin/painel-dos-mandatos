@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T18:46:03-03:00",
+  "atualizadoEm": "2026-12-17T15:28:39-03:00",
   "itens": [
     {
       "identificacao": "MPV 1154/2023",
@@ -2157,9 +2157,9 @@
       "codigoMateria": 175870,
       "data": "2026-09-25",
       "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
-      "situacao": "AGUARDANDO LEITURA",
-      "deliberacao": null,
-      "tramitando": true
+      "situacao": "APROVADO O PROJETO DE LEI DE CONVERSÃO",
+      "deliberacao": "APROVADO_PLV",
+      "tramitando": false
     },
     {
       "identificacao": "MPV 1394/2026",
@@ -2283,7 +2283,7 @@
       "codigoMateria": 176942,
       "data": "2026-12-10",
       "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para ampliar a participação das entidades esportivas no produto da arrecadação da loteria de prognósticos numéricos e destinar parcela dessa arrecadação à Agência Brasileira de Promoção Internacional do Turismo.",
-      "situacao": "MATÉRIA DESPACHADA",
+      "situacao": "AGUARDANDO INSTALAÇÃO DA COMISSÃO",
       "deliberacao": null,
       "tramitando": true
     }
