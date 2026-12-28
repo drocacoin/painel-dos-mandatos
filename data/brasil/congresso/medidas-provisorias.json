@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T16:38:15-03:00",
+  "atualizadoEm": "2026-12-28T20:24:50-03:00",
   "itens": [
     {
       "identificacao": "MPV 1154/2023",
@@ -2095,7 +2095,7 @@
       "data": "2026-08-25",
       "ementa": "Dispõe sobre a prorrogação excepcional dos prazos de suspensão de tributos previstos no regime aduaneiro especial de drawback suspensão, de que trata o art. 12 da Lei nº 11.945, de 4 de junho de 2009, para atos concessórios cujo cumprimento dos compromissos de exportação seja comprovadamente afetado pela aplicação de tarifas adicionais, diferenciadas por país de origem, sobre exportações brasileiras aos Estados Unidos da América.",
       "situacao": "SEM EFICÁCIA",
-      "deliberacao": null,
+      "deliberacao": "PERDA_EFICACIA",
       "tramitando": false
     },
     {
@@ -2104,7 +2104,7 @@
       "data": "2026-08-25",
       "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$ 7.000.000.000,00, para o fim que especifica.",
       "situacao": "SEM EFICÁCIA",
-      "deliberacao": null,
+      "deliberacao": "PERDA_EFICACIA",
       "tramitando": false
     },
     {
@@ -2113,7 +2113,7 @@
       "data": "2026-08-25",
       "ementa": "Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 3.152.000.000,00, para o fim que especifica.",
       "situacao": "SEM EFICÁCIA",
-      "deliberacao": null,
+      "deliberacao": "PERDA_EFICACIA",
       "tramitando": false
     },
     {
@@ -2293,6 +2293,15 @@
       "data": "2026-12-19",
       "ementa": "Institui regime jurídico transitório destinado à preservação da integridade e da disponibilidade dos depósitos judiciais, dos depósitos administrativos e dos valores destinados ao pagamento de precatórios e requisições de pequeno valor mantidos no Banco de Brasília S.A., para fins da execução dos termos do acordo homologado pelo Supremo Tribunal Federal nos autos da Ação Cível Originária nº 3.755, e estabelece medidas patrimoniais, financeiras e fiscais necessárias à sua implementação.",
       "situacao": "AGUARDANDO DESIGNAÇÃO MEMBROS COMISSÃO",
+      "deliberacao": null,
+      "tramitando": true
+    },
+    {
+      "identificacao": "MPV 1409/2026",
+      "codigoMateria": 177256,
+      "data": "2026-12-24",
+      "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$ 3.023.168.294,00, para o fim que especifica.",
+      "situacao": "MATÉRIA DESPACHADA",
       "deliberacao": null,
       "tramitando": true
     }
