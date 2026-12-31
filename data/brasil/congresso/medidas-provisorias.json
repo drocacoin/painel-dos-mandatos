@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T20:24:50-03:00",
+  "atualizadoEm": "2026-12-31T17:34:45-03:00",
   "itens": [
     {
       "identificacao": "MPV 1154/2023",
@@ -2302,6 +2302,33 @@
       "data": "2026-12-24",
       "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$ 3.023.168.294,00, para o fim que especifica.",
       "situacao": "MATÉRIA DESPACHADA",
+      "deliberacao": null,
+      "tramitando": true
+    },
+    {
+      "identificacao": "MPV 1410/2026",
+      "codigoMateria": 177266,
+      "data": "2026-12-30",
+      "ementa": "Abre crédito extraordinário em favor do Ministério do Meio Ambiente e Mudança do Clima, no valor de R$ 87.191.935,00, para os fins que especifica.",
+      "situacao": null,
+      "deliberacao": null,
+      "tramitando": true
+    },
+    {
+      "identificacao": "MPV 1411/2026",
+      "codigoMateria": 177267,
+      "data": "2026-12-30",
+      "ementa": "Abre crédito extraordinário, em favor do Ministério do Meio Ambiente e Mudança do Clima, no valor de R$ 15.900.000,00, para o fim que especifica.",
+      "situacao": null,
+      "deliberacao": null,
+      "tramitando": true
+    },
+    {
+      "identificacao": "MPV 1412/2026",
+      "codigoMateria": 177268,
+      "data": "2026-12-31",
+      "ementa": "Altera a Lei Complementar nº 235, de 27 de agosto de 2026, para dispor sobre a apuração e o rateio da subvenção econômica aos produtores e às cooperativas de produtores de etanol hidratado e sobre o compartilhamento de dados e documentos fiscais para essa finalidade.",
+      "situacao": null,
       "deliberacao": null,
       "tramitando": true
     }
